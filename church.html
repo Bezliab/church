@@ -1,0 +1,2424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>His Mercy and Glory Bible Church</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="church.css" />
+  </head>
+  <body>
+    <!-- ============================
+     NAVIGATION
+============================ -->
+    <nav id="nav">
+      <div class="nav-inner">
+        <div
+          class="nav-logo"
+          onclick="showPage('home')"
+          style="cursor: pointer"
+        >
+          <div class="nav-logo-icon">✦</div>
+          <div class="nav-logo-text">
+            His Mercy and Glory Bible
+            <span>Church · Est. 2006</span>
+          </div>
+        </div>
+        <div class="nav-links">
+          <span class="nav-link" onclick="showPage('home')">Home</span>
+          <span class="nav-link" onclick="showPage('about')">About</span>
+          <span class="nav-link" onclick="showPage('services')">Services</span>
+          <span class="nav-link" onclick="showPage('events')">Events</span>
+          <span class="nav-link" onclick="showPage('sermons')">Sermons</span>
+          <span class="nav-link" onclick="showPage('resources')"
+            >Resources</span
+          >
+          <span class="nav-link" onclick="showPage('contact')">Contact</span>
+          <span class="nav-link" onclick="showPage('admin')">Admin</span>
+        </div>
+        <button
+          class="hamburger"
+          id="hamburger"
+          onclick="toggleMenu()"
+          aria-label="Menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('home');
+          toggleMenu();
+        "
+        >🏠 Home</span
+      >
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('about');
+          toggleMenu();
+        "
+        >📖 About</span
+      >
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('services');
+          toggleMenu();
+        "
+        >🗓 Services</span
+      >
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('events');
+          toggleMenu();
+        "
+        >📅 Events</span
+      >
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('sermons');
+          toggleMenu();
+        "
+        >🎙 Sermons</span
+      >
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('resources');
+          toggleMenu();
+        "
+        >📁 Resources</span
+      >
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('contact');
+          toggleMenu();
+        "
+        >✉️ Contact</span
+      >
+      <span
+        class="mobile-link"
+        onclick="
+          showPage('admin');
+          toggleMenu();
+        "
+        >🔒 Admin</span
+      >
+    </div>
+
+    <!-- ============================
+     HOME PAGE
+============================ -->
+    <div class="page active" id="page-home">
+      <!-- Hero -->
+      <div class="hero watermark-bg">
+        <div class="hero-pattern"></div>
+        <div class="hero-inner">
+          <div class="hero-badge fade-up">
+            Welcome to His Mercy and Glory Bible Church
+          </div>
+          <h1 class="fade-up fade-up-1">
+            Where <em>Faith</em> Meets<br />Community & Purpose
+          </h1>
+          <p class="hero-sub fade-up fade-up-2">
+            Rooted in the Word. Growing in grace. Reaching out in love. Join
+            thousands who have found a spiritual home here.
+          </p>
+          <div class="service-times fade-up fade-up-3">
+            <div class="service-time">Sunday: 8:00 AM</div>
+            <div class="service-time">Tuesday: 5:00 PM</div>
+            <!-- <div class="service-time">Friday: 7:00 PM</div> -->
+          </div>
+          <div class="hero-ctas fade-up fade-up-4">
+            <button class="btn-primary" onclick="showPage('contact')">
+              ✦ Join Us This Sunday
+            </button>
+            <button class="btn-secondary" onclick="showPage('sermons')">
+              ▶ Watch Sermons
+            </button>
+            <button class="btn-secondary" onclick="showPage('resources')">
+              ↓ Bulletins
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Highlights -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label">What We Offer</div>
+            <h2 class="section-title">Life-Changing Programmes</h2>
+            <p class="section-subtitle">
+              Every gathering is an opportunity for transformation, fellowship,
+              and deeper connection with God.
+            </p>
+          </div>
+          <div class="cards-grid">
+            <div class="highlight-card fade-up" onclick="showPage('services')">
+              <div class="card-icon">⛪</div>
+              <div class="card-title">Sunday Service</div>
+              <div class="card-desc">
+                Uplifting worship, powerful preaching, and heartfelt fellowship
+                every Sunday morning.
+              </div>
+              <span class="card-tag tag-green">7:30 AM · 10:00 AM</span>
+            </div>
+            <div
+              class="highlight-card fade-up fade-up-1"
+              onclick="showPage('services')"
+            >
+              <div class="card-icon">📖</div>
+              <div class="card-title">Mid-Week Services</div>
+              <div class="card-desc">
+                Prayer meetings and Bible study to keep you rooted through the
+                week.
+              </div>
+              <span class="card-tag tag-red">Wed & Fri Evenings</span>
+            </div>
+            <div
+              class="highlight-card fade-up fade-up-2"
+              onclick="showPage('services')"
+            >
+              <div class="card-icon">🌙</div>
+              <div class="card-title">Monthly Programmes</div>
+              <div class="card-desc">
+                Night vigils, youth breakfasts, women's fellowships — something
+                for every member.
+              </div>
+              <span class="card-tag tag-yellow">Monthly</span>
+            </div>
+            <div
+              class="highlight-card fade-up fade-up-3"
+              onclick="showPage('services')"
+            >
+              <div class="card-icon">📋</div>
+              <div class="card-title">Quarterly Programme</div>
+              <div class="card-desc">
+                Major conventions, leadership trainings, and family camps held
+                every quarter.
+              </div>
+              <span class="card-tag tag-silver">4× Yearly</span>
+            </div>
+            <div
+              class="highlight-card fade-up fade-up-4"
+              onclick="showPage('events')"
+            >
+              <div class="card-icon">🌟</div>
+              <div class="card-title">Special Programmes</div>
+              <div class="card-desc">
+                Annual revivals, crusades, and community outreach events that
+                transform lives.
+              </div>
+              <span class="card-tag tag-green">See Calendar</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Announcements -->
+      <section class="announce-section">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label red">Latest Updates</div>
+            <h2 class="section-title">Announcements</h2>
+          </div>
+          <div class="announce-list">
+            <div class="announce-item">
+              <div class="announce-dot"></div>
+              <div>
+                <div class="announce-title">
+                  Annual Convention Registration Now Open
+                </div>
+                <div class="announce-body">
+                  The 39th Annual Conventions holds March 15–17. Early
+                  registration closes February 28. Accommodation packages
+                  available.
+                </div>
+                <div class="announce-date">Posted: Feb 12, 2026</div>
+              </div>
+            </div>
+            <div class="announce-item" style="border-left-color: var(--red)">
+              <div class="announce-dot" style="background: var(--red)"></div>
+              <div>
+                <div class="announce-title">Communion Sunday – February 23</div>
+                <div class="announce-body">
+                  All members are encouraged to attend both services. New
+                  members' class precedes the 7:30 AM service.
+                </div>
+                <div class="announce-date">Posted: Feb 18, 2026</div>
+              </div>
+            </div>
+            <div class="announce-item" style="border-left-color: var(--yellow)">
+              <div class="announce-dot" style="background: var(--yellow)"></div>
+              <div>
+                <div class="announce-title">
+                  Youth Camp 2026 – Applications Open
+                </div>
+                <div class="announce-body">
+                  Ages 13–25. June 6–8 at Covenant Retreat Centre. Download
+                  application form in Resources.
+                </div>
+                <div class="announce-date">Posted: Feb 10, 2026</div>
+              </div>
+            </div>
+            <div class="announce-item">
+              <div class="announce-dot"></div>
+              <div>
+                <div class="announce-title">
+                  Sunday Bulletins Now Available Online
+                </div>
+                <div class="announce-body">
+                  Download weekly bulletins every Friday from the Resources
+                  section. Printer-friendly format included.
+                </div>
+                <div class="announce-date">Posted: Feb 5, 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Upcoming Events Preview -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label yellow">Coming Up</div>
+            <h2 class="section-title">Upcoming Events</h2>
+            <p class="section-subtitle">
+              Mark your calendar and come prepared to encounter God.
+            </p>
+          </div>
+          <div class="events-grid">
+            <div class="event-card">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #1a5c3a, #2d7a51)"
+              >
+                Revival
+                <span class="event-poster-label">Special</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">40-Day Prayer & Fasting Revival</div>
+                <div class="event-meta">
+                  <span>📅 Mar 1 – Apr 9, 2026</span>
+                  <span>📍 Main Sanctuary</span>
+                </div>
+                <div class="event-desc">
+                  Join the church in 40 days of consecrated prayer and fasting
+                  to usher in breakthrough and revival.
+                </div>
+                <button class="btn-outline" onclick="showPage('events')">
+                  Learn More →
+                </button>
+              </div>
+            </div>
+            <div class="event-card">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #8a6700, #d4a017)"
+              >
+                Convention
+                <span class="event-poster-label">Quarterly</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">39th Annual Convention</div>
+                <div class="event-meta">
+                  <span>📅 Mar 15–17, 2026</span>
+                  <span>📍 Grace Hall</span>
+                </div>
+                <div class="event-desc">
+                  Three days of powerful ministry, worship, and fellowship with
+                  guest ministers from across the nation.
+                </div>
+                <button class="btn-outline" onclick="showPage('events')">
+                  Register →
+                </button>
+              </div>
+            </div>
+            <div class="event-card">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #c0392b, #e74c3c)"
+              >
+                Youth
+                <span class="event-poster-label">Monthly</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">Youth Breakfast & Mentoring</div>
+                <div class="event-meta">
+                  <span>📅 Mar 8, 2026</span>
+                  <span>📍 Fellowship Hall</span>
+                </div>
+                <div class="event-desc">
+                  Monthly breakfast for young adults aged 18–35 with mentoring,
+                  networking, and morning devotion.
+                </div>
+                <button class="btn-outline" onclick="showPage('events')">
+                  Details →
+                </button>
+              </div>
+            </div>
+          </div>
+          <div style="text-align: center; margin-top: 36px">
+            <button class="btn-primary" onclick="showPage('events')">
+              View Full Calendar →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inspirational Quote Band -->
+      <section
+        style="background: var(--green); padding: 60px 24px; text-align: center"
+      >
+        <div class="container">
+          <div
+            style="
+              font-size: 2.5rem;
+              margin-bottom: 16px;
+              color: var(--yellow-light);
+            "
+          >
+            ❝
+          </div>
+          <blockquote
+            style="
+              font-family: var(--font-head);
+              font-size: clamp(1.6rem, 3vw, 2.4rem);
+              color: white;
+              font-style: italic;
+              max-width: 700px;
+              margin: 0 auto 16px;
+              line-height: 1.4;
+            "
+          >
+            For where two or three are gathered together in my name, there am I
+            in the midst of them.
+          </blockquote>
+          <p style="font-size: 0.9rem; color: rgba(255, 255, 255, 0.6)">
+            Matthew 18:20 · King James Version
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================
+     ABOUT PAGE
+============================ -->
+    <div class="page" id="page-about">
+      <div class="about-hero watermark-bg">
+        <h1 class="fade-up">About His Mercy and Glory Bible Church</h1>
+        <p class="fade-up fade-up-1">
+          A community of faith, love, and purpose — serving God and people since
+          1985.
+        </p>
+      </div>
+
+      <!-- Vision / Mission / Core Values -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label">Our Foundation</div>
+            <h2 class="section-title">Vision, Mission & Values</h2>
+          </div>
+          <div class="vmc-grid">
+            <div class="vmc-card">
+              <div class="vmc-icon">🔭</div>
+              <h3>Our Vision</h3>
+              <p>
+                To be a church that transforms communities through the power of
+                the Holy Spirit — raising disciples who carry God's presence
+                into every sphere of society.
+              </p>
+            </div>
+            <div class="vmc-card">
+              <div class="vmc-icon">🎯</div>
+              <h3>Our Mission</h3>
+              <p>
+                To reach the lost, root the saved, and release the equipped —
+                building a church that reflects the heart of Jesus Christ to
+                this generation and the next.
+              </p>
+            </div>
+            <div class="vmc-card">
+              <div class="vmc-icon">💎</div>
+              <h3>Core Values</h3>
+              <p>
+                Word-centred worship. Prayer-driven ministry. Community-rooted
+                love. Excellence in service. Spirit-led leadership. Generosity
+                and stewardship.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- History -->
+      <section style="background: var(--silver)">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label red">Our Story</div>
+            <h2 class="section-title">A Legacy of Faith</h2>
+          </div>
+          <div style="max-width: 760px; margin: 0 auto">
+            <div
+              style="
+                background: white;
+                border-radius: var(--radius-lg);
+                padding: 40px;
+                border: 1px solid var(--silver-dark);
+                box-shadow: var(--shadow-sm);
+              "
+            >
+              <p
+                style="
+                  font-size: 1rem;
+                  color: var(--text);
+                  line-height: 1.9;
+                  margin-bottom: 20px;
+                "
+              >
+                His Mercy and Glory Bible Church was founded in 2006 by Pastor
+                Soji Adeniji with a congregation of twelve faithful members
+                meeting under a mango tree in the heart of the city. From those
+                humble beginnings, what started as a small prayer group grew
+                into one of the most vibrant and influential churches in the
+                region.
+              </p>
+              <p
+                style="
+                  font-size: 1rem;
+                  color: var(--text);
+                  line-height: 1.9;
+                  margin-bottom: 20px;
+                "
+              >
+                Over four decades, God has been faithful — the church has grown
+                to over 5,000 members, planted 18 daughter churches across three
+                states, and runs community development programmes touching
+                thousands of lives annually through education, healthcare
+                outreach, and economic empowerment.
+              </p>
+              <p style="font-size: 1rem; color: var(--text); line-height: 1.9">
+                Today, His Mercy and Glory continues under the anointed
+                leadership of Pastor Soji Adeniji, carrying forward the original
+                vision: that every life that comes in contact with this
+                community leaves transformed by the grace of God.
+              </p>
+              <div
+                style="
+                  display: flex;
+                  gap: 32px;
+                  margin-top: 28px;
+                  flex-wrap: wrap;
+                "
+              >
+                <div style="text-align: center">
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2.5rem;
+                      font-weight: 700;
+                      color: var(--green);
+                    "
+                  >
+                    5,000+
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.8rem;
+                      color: var(--text-muted);
+                      text-transform: uppercase;
+                      letter-spacing: 0.06em;
+                      font-weight: 600;
+                    "
+                  >
+                    Members
+                  </div>
+                </div>
+                <div style="text-align: center">
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2.5rem;
+                      font-weight: 700;
+                      color: var(--red);
+                    "
+                  >
+                    18
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.8rem;
+                      color: var(--text-muted);
+                      text-transform: uppercase;
+                      letter-spacing: 0.06em;
+                      font-weight: 600;
+                    "
+                  >
+                    Daughter Churches
+                  </div>
+                </div>
+                <div style="text-align: center">
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2.5rem;
+                      font-weight: 700;
+                      color: #8a6700;
+                    "
+                  >
+                    40+
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.8rem;
+                      color: var(--text-muted);
+                      text-transform: uppercase;
+                      letter-spacing: 0.06em;
+                      font-weight: 600;
+                    "
+                  >
+                    Years of Grace
+                  </div>
+                </div>
+                <div style="text-align: center">
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2.5rem;
+                      font-weight: 700;
+                      color: var(--green);
+                    "
+                  >
+                    3
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.8rem;
+                      color: var(--text-muted);
+                      text-transform: uppercase;
+                      letter-spacing: 0.06em;
+                      font-weight: 600;
+                    "
+                  >
+                    States Reached
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Leadership -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label yellow">Meet the Team</div>
+            <h2 class="section-title">Our Leadership</h2>
+            <p class="section-subtitle">
+              Anointed leaders committed to guiding the congregation with
+              wisdom, love, and integrity.
+            </p>
+          </div>
+          <div class="leadership-grid">
+            <div class="leader-card">
+              <div class="leader-photo">👨‍💼</div>
+              <div class="leader-body">
+                <div class="leader-name">Pastor David Adeyemi</div>
+                <div class="leader-title">Senior Pastor</div>
+                <div class="leader-bio">
+                  A third-generation minister with over 20 years in pastoral
+                  ministry. Holds a Master of Divinity from UNILAG Chaplaincy.
+                  Passionate about discipleship and community transformation.
+                </div>
+              </div>
+            </div>
+            <div class="leader-card">
+              <div class="leader-photo">👩‍💼</div>
+              <div class="leader-body">
+                <div class="leader-name">Pastor Mrs. Grace Adeyemi</div>
+                <div class="leader-title">
+                  Co-Pastor & Women's Ministry Lead
+                </div>
+                <div class="leader-bio">
+                  A gifted teacher and counsellor. Leads the Virtuous Women
+                  Fellowship and oversees pastoral care across all departments.
+                </div>
+              </div>
+            </div>
+            <div class="leader-card">
+              <div class="leader-photo">👨‍⚕️</div>
+              <div class="leader-body">
+                <div class="leader-name">Deacon Samuel Okeke</div>
+                <div class="leader-title">Head Deacon & Finance</div>
+                <div class="leader-bio">
+                  Brings 15 years of financial expertise to the church's
+                  stewardship ministry. Oversees transparency and accountability
+                  in all church operations.
+                </div>
+              </div>
+            </div>
+            <div class="leader-card">
+              <div class="leader-photo">👨‍🎓</div>
+              <div class="leader-body">
+                <div class="leader-name">Pastor Joshua Nwosu</div>
+                <div class="leader-title">Youth Pastor</div>
+                <div class="leader-bio">
+                  Dynamic youth leader who has grown the youth ministry from 50
+                  to over 800 active members. Founder of the GCC Youth Camp
+                  initiative.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================
+     SERVICES PAGE
+============================ -->
+    <div class="page" id="page-services">
+      <div class="page-hero">
+        <h1>Services & Programmes</h1>
+        <p>
+          Every gathering is intentional — come ready to encounter God and grow.
+        </p>
+      </div>
+
+      <!-- Sunday Service -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label">Weekly Gathering</div>
+            <h2 class="section-title">Sunday Service</h2>
+          </div>
+          <div
+            style="
+              background: linear-gradient(135deg, var(--green), #1e6b44);
+              border-radius: var(--radius-lg);
+              padding: 40px;
+              color: white;
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 40px;
+              align-items: center;
+            "
+          >
+            <div>
+              <h3
+                style="
+                  font-family: var(--font-head);
+                  font-size: 1.8rem;
+                  margin-bottom: 12px;
+                "
+              >
+                Join Us Every Sunday
+              </h3>
+              <p style="opacity: 0.85; line-height: 1.8; margin-bottom: 20px">
+                Two services designed to accommodate everyone. The First Service
+                offers a more traditional, devotional atmosphere, while the
+                Second Service features a full worship experience with the choir
+                and all departments.
+              </p>
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div
+                  style="
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 14px 18px;
+                    border-radius: 10px;
+                  "
+                >
+                  <strong>First Service</strong> — 7:30 AM<br />
+                  <span style="opacity: 0.7; font-size: 0.85rem"
+                    >Main Sanctuary · Traditional Worship</span
+                  >
+                </div>
+                <div
+                  style="
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 14px 18px;
+                    border-radius: 10px;
+                  "
+                >
+                  <strong>Second Service</strong> — 10:00 AM<br />
+                  <span style="opacity: 0.7; font-size: 0.85rem"
+                    >Main Sanctuary · Full Choir & Departments</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              style="
+                text-align: center;
+                font-size: 8rem;
+                opacity: 0.2;
+                font-family: var(--font-head);
+              "
+            >
+              ⛪
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mid-Week Services -->
+      <section class="prog-section">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label red">Mid-Week</div>
+            <h2 class="section-title">Mid-Week Services</h2>
+            <p class="section-subtitle">
+              Sustaining your spiritual fire through the week with prayer and
+              the Word.
+            </p>
+          </div>
+          <div class="prog-grid">
+            <div class="prog-card">
+              <div class="prog-type">Mid-Week Service 1</div>
+              <div class="prog-name">Power Hour Prayer Meeting</div>
+              <div class="prog-schedule">
+                <span>📅 Every Wednesday</span>
+                <span>🕕 6:00 PM – 7:30 PM</span>
+                <span>📍 Prayer Chapel</span>
+              </div>
+              <div class="prog-desc">
+                An intense, Spirit-filled prayer session dedicated to
+                intercession for the church, nation, and individual
+                breakthroughs. Led by the prayer department with structured
+                prayer topics each week.
+              </div>
+            </div>
+            <div class="prog-card red">
+              <div class="prog-type">Mid-Week Service 2</div>
+              <div class="prog-name">Friday Bible Study</div>
+              <div class="prog-schedule">
+                <span>📅 Every Friday</span>
+                <span>🕖 7:00 PM – 9:00 PM</span>
+                <span>📍 Main Sanctuary</span>
+              </div>
+              <div class="prog-desc">
+                Deep-dive expository Bible teaching by the Senior Pastor or
+                designated ministers. Includes group discussions, Q&A sessions,
+                and practical application for everyday living. Notes available
+                for download.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Monthly Programmes -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label yellow">Monthly</div>
+            <h2 class="section-title">Monthly Programmes</h2>
+            <p class="section-subtitle">
+              Recurring gatherings each month designed for every arm of the
+              church family.
+            </p>
+          </div>
+          <div class="prog-grid">
+            <div class="prog-card yellow">
+              <div class="prog-type">Monthly Programme 1</div>
+              <div class="prog-name">All-Night Vigil</div>
+              <div class="prog-schedule">
+                <span>📅 Last Friday of Month</span>
+                <span>🕙 10:00 PM – 4:00 AM</span>
+                <span>📍 Main Sanctuary</span>
+              </div>
+              <div class="prog-desc">
+                Monthly night of worship, intercession, and prayer warfare. A
+                cherished tradition in the church — members testify of
+                significant breakthroughs received at the vigil.
+              </div>
+            </div>
+            <div class="prog-card">
+              <div class="prog-type">Monthly Programme 2</div>
+              <div class="prog-name">Youth Breakfast & Mentoring</div>
+              <div class="prog-schedule">
+                <span>📅 2nd Saturday of Month</span>
+                <span>🕗 8:00 AM – 11:00 AM</span>
+                <span>📍 Fellowship Hall</span>
+              </div>
+              <div class="prog-desc">
+                A monthly breakfast for young adults (18–35) combining
+                discipleship, career mentoring from seasoned professionals,
+                networking, and morning devotion. Breakfast is served!
+              </div>
+            </div>
+            <div class="prog-card red">
+              <div class="prog-type">Monthly Programme 3</div>
+              <div class="prog-name">Virtuous Women Fellowship</div>
+              <div class="prog-schedule">
+                <span>📅 1st Saturday of Month</span>
+                <span>🕒 3:00 PM – 5:30 PM</span>
+                <span>📍 Women's Hall</span>
+              </div>
+              <div class="prog-desc">
+                A safe, uplifting space for women of all ages to share, grow in
+                faith, learn practical life skills, and support one another.
+                Guest speakers, skills workshops, and refreshments monthly.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quarterly Programme -->
+      <section style="background: var(--silver)">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label">Quarterly</div>
+            <h2 class="section-title">Quarterly Convention</h2>
+          </div>
+          <div
+            style="
+              background: white;
+              border-radius: var(--radius-lg);
+              padding: 40px;
+              border: 1px solid var(--silver-dark);
+              box-shadow: var(--shadow-sm);
+              max-width: 800px;
+              margin: 0 auto;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                gap: 24px;
+                align-items: flex-start;
+                flex-wrap: wrap;
+              "
+            >
+              <div style="flex: 1; min-width: 260px">
+                <div class="prog-type" style="margin-bottom: 8px">
+                  Quarterly Programme
+                </div>
+                <h3
+                  style="
+                    font-family: var(--font-head);
+                    font-size: 1.8rem;
+                    font-weight: 700;
+                    margin-bottom: 12px;
+                  "
+                >
+                  Annual General Convention
+                </h3>
+                <div class="prog-schedule" style="margin-bottom: 16px">
+                  <span>📅 March & September</span>
+                  <span>📍 Grace Convention Hall</span>
+                </div>
+                <p
+                  style="
+                    font-size: 0.9rem;
+                    color: var(--text-muted);
+                    line-height: 1.8;
+                    margin-bottom: 20px;
+                  "
+                >
+                  The flagship event of the church calendar — three days of
+                  power-packed ministry, worship concerts, departmental
+                  exhibitions, and general assembly. Guest ministers of national
+                  and international repute are invited. Accommodation and
+                  feeding packages available for those travelling from outside
+                  the city.
+                </p>
+                <button class="btn-primary" onclick="showPage('events')">
+                  Register for Convention →
+                </button>
+              </div>
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: 1fr 1fr;
+                  gap: 12px;
+                  flex-shrink: 0;
+                "
+              >
+                <div
+                  style="
+                    background: var(--green-pale);
+                    border-radius: 10px;
+                    padding: 16px;
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2rem;
+                      color: var(--green);
+                      font-weight: 700;
+                    "
+                  >
+                    3
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.75rem;
+                      color: var(--text-muted);
+                      font-weight: 600;
+                    "
+                  >
+                    Days
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: #fff8e1;
+                    border-radius: 10px;
+                    padding: 16px;
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2rem;
+                      color: #8a6700;
+                      font-weight: 700;
+                    "
+                  >
+                    10+
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.75rem;
+                      color: var(--text-muted);
+                      font-weight: 600;
+                    "
+                  >
+                    Ministers
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: #fdf0ee;
+                    border-radius: 10px;
+                    padding: 16px;
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2rem;
+                      color: var(--red);
+                      font-weight: 700;
+                    "
+                  >
+                    2k+
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.75rem;
+                      color: var(--text-muted);
+                      font-weight: 600;
+                    "
+                  >
+                    Attendees
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: var(--green-pale);
+                    border-radius: 10px;
+                    padding: 16px;
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-family: var(--font-head);
+                      font-size: 2rem;
+                      color: var(--green);
+                      font-weight: 700;
+                    "
+                  >
+                    Free
+                  </div>
+                  <div
+                    style="
+                      font-size: 0.75rem;
+                      color: var(--text-muted);
+                      font-weight: 600;
+                    "
+                  >
+                    Registration
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Special Programmes -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <div class="section-label red">Special</div>
+            <h2 class="section-title">Special Programmes</h2>
+            <p class="section-subtitle">
+              Extraordinary events that mark the year with encounters and
+              milestones.
+            </p>
+          </div>
+          <div class="prog-grid">
+            <div class="prog-card red">
+              <div class="prog-type">Annual Special</div>
+              <div class="prog-name">40-Day Prayer & Fasting Revival</div>
+              <div class="prog-schedule">
+                <span>📅 March 1 – April 9</span><span>📍 Sanctuary</span>
+              </div>
+              <div class="prog-desc">
+                The entire church joins in 40 days of consecrated prayer and
+                partial fasting, following structured prayer guides issued to
+                all members.
+              </div>
+            </div>
+            <div class="prog-card yellow">
+              <div class="prog-type">Annual Special</div>
+              <div class="prog-name">Easter Cantata & Passion Play</div>
+              <div class="prog-schedule">
+                <span>📅 Good Friday</span><span>📍 Main Sanctuary</span>
+              </div>
+              <div class="prog-desc">
+                A dramatic presentation of the passion of Christ through music,
+                drama, and dance — powerful, soul-stirring, and
+                life-transforming every year.
+              </div>
+            </div>
+            <div class="prog-card">
+              <div class="prog-type">Annual Special</div>
+              <div class="prog-name">Youth Camp</div>
+              <div class="prog-schedule">
+                <span>📅 June</span><span>📍 Covenant Retreat Centre</span>
+              </div>
+              <div class="prog-desc">
+                Three-day camp for ages 13–25. Leadership training, worship,
+                sports, and discipleship activities that shape the next
+                generation of leaders.
+              </div>
+            </div>
+            <div class="prog-card red">
+              <div class="prog-type">Annual Special</div>
+              <div class="prog-name">Carol Service & Thanksgiving</div>
+              <div class="prog-schedule">
+                <span>📅 December</span><span>📍 Open Air Grounds</span>
+              </div>
+              <div class="prog-desc">
+                A grand outdoor carol service and thanksgiving ceremony marking
+                the end of the year — thanksgiving offerings, choir concert, and
+                food sharing.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================
+     EVENTS PAGE
+============================ -->
+    <div class="page" id="page-events">
+      <div class="page-hero">
+        <h1>Events Calendar</h1>
+        <p>Stay connected with what God is doing in our community.</p>
+      </div>
+      <section>
+        <div class="container">
+          <div class="filter-bar">
+            <input
+              type="text"
+              placeholder="🔍 Search events..."
+              id="event-search"
+              oninput="filterEvents()"
+            />
+            <button
+              class="filter-btn active"
+              onclick="filterEvents('all', this)"
+            >
+              All
+            </button>
+            <button class="filter-btn" onclick="filterEvents('midweek', this)">
+              Mid-Week
+            </button>
+            <button class="filter-btn" onclick="filterEvents('monthly', this)">
+              Monthly
+            </button>
+            <button
+              class="filter-btn"
+              onclick="filterEvents('quarterly', this)"
+            >
+              Quarterly
+            </button>
+            <button class="filter-btn" onclick="filterEvents('special', this)">
+              Special
+            </button>
+          </div>
+          <div class="events-grid" id="events-grid">
+            <div class="event-card" data-cat="special">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #1a5c3a, #2d7a51)"
+              >
+                Revival<span class="event-poster-label">Special</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">40-Day Prayer & Fasting Revival</div>
+                <div class="event-meta">
+                  <span>📅 Mar 1 – Apr 9</span><span>📍 Main Sanctuary</span>
+                </div>
+                <div class="event-desc">
+                  Join the church in 40 days of consecrated prayer and fasting
+                  to usher in breakthrough and revival.
+                </div>
+                <button class="btn-outline">Details →</button>
+              </div>
+            </div>
+            <div class="event-card" data-cat="quarterly">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #8a6700, #d4a017)"
+              >
+                Convention<span class="event-poster-label">Quarterly</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">39th Annual Convention</div>
+                <div class="event-meta">
+                  <span>📅 Mar 15–17</span><span>📍 Grace Hall</span>
+                </div>
+                <div class="event-desc">
+                  Three days of powerful ministry, worship, and fellowship with
+                  guest ministers from across the nation.
+                </div>
+                <button class="btn-outline">Register →</button>
+              </div>
+            </div>
+            <div class="event-card" data-cat="monthly">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #c0392b, #e74c3c)"
+              >
+                Youth<span class="event-poster-label">Monthly</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">Youth Breakfast & Mentoring</div>
+                <div class="event-meta">
+                  <span>📅 Mar 8</span><span>📍 Fellowship Hall</span>
+                </div>
+                <div class="event-desc">
+                  Monthly breakfast for young adults with mentoring, networking,
+                  and morning devotion.
+                </div>
+                <button class="btn-outline">Details →</button>
+              </div>
+            </div>
+            <div class="event-card" data-cat="monthly">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #2d3d6e, #4a5fa8)"
+              >
+                Women<span class="event-poster-label">Monthly</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">Virtuous Women Fellowship</div>
+                <div class="event-meta">
+                  <span>📅 Mar 1</span><span>📍 Women's Hall</span>
+                </div>
+                <div class="event-desc">
+                  Uplifting gathering for women of all ages to share, grow, and
+                  support one another.
+                </div>
+                <button class="btn-outline">Details →</button>
+              </div>
+            </div>
+            <div class="event-card" data-cat="monthly">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #1a3a5c, #2d6ea8)"
+              >
+                Vigil<span class="event-poster-label">Monthly</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">All-Night Vigil</div>
+                <div class="event-meta">
+                  <span>📅 Mar 27</span><span>📍 Main Sanctuary</span>
+                </div>
+                <div class="event-desc">
+                  Monthly night of worship, intercession, and prayer warfare. 10
+                  PM to dawn.
+                </div>
+                <button class="btn-outline">Details →</button>
+              </div>
+            </div>
+            <div class="event-card" data-cat="midweek">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #2d5c3a, #4a8a5c)"
+              >
+                Prayer<span class="event-poster-label">Mid-Week</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">Power Hour Prayer Meeting</div>
+                <div class="event-meta">
+                  <span>📅 Every Wednesday</span><span>📍 Prayer Chapel</span>
+                </div>
+                <div class="event-desc">
+                  Spirit-filled intercession session every Wednesday evening
+                  from 6 PM.
+                </div>
+                <button class="btn-outline">Details →</button>
+              </div>
+            </div>
+            <div class="event-card" data-cat="special">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #4a1a3a, #8a2d6e)"
+              >
+                Easter<span class="event-poster-label">Special</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">Easter Cantata & Passion Play</div>
+                <div class="event-meta">
+                  <span>📅 Apr 18</span><span>📍 Main Sanctuary</span>
+                </div>
+                <div class="event-desc">
+                  Dramatic presentation of Christ's passion through music,
+                  drama, and dance.
+                </div>
+                <button class="btn-outline">Details →</button>
+              </div>
+            </div>
+            <div class="event-card" data-cat="special">
+              <div
+                class="event-poster"
+                style="background: linear-gradient(135deg, #3a1a1a, #8a3030)"
+              >
+                Camp<span class="event-poster-label">Special</span>
+              </div>
+              <div class="event-body">
+                <div class="event-title">GCC Youth Camp 2026</div>
+                <div class="event-meta">
+                  <span>📅 Jun 6–8</span><span>📍 Covenant Retreat Centre</span>
+                </div>
+                <div class="event-desc">
+                  Three-day camp for ages 13–25. Leadership, worship, sports,
+                  and discipleship activities.
+                </div>
+                <button class="btn-outline">Apply →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================
+     SERMONS PAGE
+============================ -->
+    <div class="page" id="page-sermons">
+      <div class="page-hero">
+        <h1>Sermons & Media</h1>
+        <p>
+          Every word preached here is meant to change a life. Yours included.
+        </p>
+      </div>
+      <section>
+        <div class="container">
+          <div class="filter-bar" style="margin-bottom: 32px">
+            <input type="text" placeholder="🔍 Search sermons..." />
+            <button class="filter-btn active">All Series</button>
+            <button class="filter-btn">Faith</button>
+            <button class="filter-btn">Prayer</button>
+            <button class="filter-btn">Growth</button>
+            <button class="filter-btn">Family</button>
+            <button class="filter-btn">Prophecy</button>
+          </div>
+          <div class="sermon-list">
+            <div class="sermon-item">
+              <div class="sermon-play">▶</div>
+              <div class="sermon-info">
+                <div class="sermon-title">The Anatomy of a Breakthrough</div>
+                <div class="sermon-meta">
+                  <span>👤 Pastor David Adeyemi</span>
+                  <span>📅 Feb 16, 2026</span>
+                  <span class="tag-green card-tag" style="font-size: 0.68rem"
+                    >Faith</span
+                  >
+                </div>
+              </div>
+              <div class="sermon-actions">
+                <button class="sermon-btn primary">Watch</button>
+                <button class="sermon-btn outline">Notes ↓</button>
+              </div>
+            </div>
+            <div class="sermon-item">
+              <div class="sermon-play" style="background: var(--red)">▶</div>
+              <div class="sermon-info">
+                <div class="sermon-title">
+                  When Prayer Changes Nothing (But Changes You)
+                </div>
+                <div class="sermon-meta">
+                  <span>👤 Pastor David Adeyemi</span>
+                  <span>📅 Feb 9, 2026</span>
+                  <span class="tag-red card-tag" style="font-size: 0.68rem"
+                    >Prayer</span
+                  >
+                </div>
+              </div>
+              <div class="sermon-actions">
+                <button class="sermon-btn primary">Watch</button>
+                <button class="sermon-btn outline">Notes ↓</button>
+              </div>
+            </div>
+            <div class="sermon-item">
+              <div class="sermon-play" style="background: #8a6700">▶</div>
+              <div class="sermon-info">
+                <div class="sermon-title">
+                  Marriage: Building on the Right Foundation
+                </div>
+                <div class="sermon-meta">
+                  <span>👤 Pst. Mrs. Grace Adeyemi</span>
+                  <span>📅 Feb 2, 2026</span>
+                  <span class="tag-yellow card-tag" style="font-size: 0.68rem"
+                    >Family</span
+                  >
+                </div>
+              </div>
+              <div class="sermon-actions">
+                <button class="sermon-btn primary">Watch</button>
+                <button class="sermon-btn outline">Notes ↓</button>
+              </div>
+            </div>
+            <div class="sermon-item">
+              <div class="sermon-play">▶</div>
+              <div class="sermon-info">
+                <div class="sermon-title">
+                  The Year of Open Doors — Prophetic Declaration 2026
+                </div>
+                <div class="sermon-meta">
+                  <span>👤 Pastor David Adeyemi</span>
+                  <span>📅 Jan 5, 2026</span>
+                  <span class="tag-green card-tag" style="font-size: 0.68rem"
+                    >Prophecy</span
+                  >
+                </div>
+              </div>
+              <div class="sermon-actions">
+                <button class="sermon-btn primary">Watch</button>
+                <button class="sermon-btn outline">Notes ↓</button>
+              </div>
+            </div>
+            <div class="sermon-item">
+              <div class="sermon-play" style="background: var(--red)">▶</div>
+              <div class="sermon-info">
+                <div class="sermon-title">
+                  Rooted: Growing Deep in Dry Seasons
+                </div>
+                <div class="sermon-meta">
+                  <span>👤 Pastor Joshua Nwosu</span>
+                  <span>📅 Jan 26, 2026</span>
+                  <span class="tag-red card-tag" style="font-size: 0.68rem"
+                    >Growth</span
+                  >
+                </div>
+              </div>
+              <div class="sermon-actions">
+                <button class="sermon-btn primary">Watch</button>
+                <button class="sermon-btn outline">Notes ↓</button>
+              </div>
+            </div>
+            <div class="sermon-item">
+              <div class="sermon-play">▶</div>
+              <div class="sermon-info">
+                <div class="sermon-title">
+                  Standing on the Promises: Faith for the Impossible
+                </div>
+                <div class="sermon-meta">
+                  <span>👤 Deacon Samuel Okeke</span>
+                  <span>📅 Jan 19, 2026</span>
+                  <span class="tag-green card-tag" style="font-size: 0.68rem"
+                    >Faith</span
+                  >
+                </div>
+              </div>
+              <div class="sermon-actions">
+                <button class="sermon-btn primary">Watch</button>
+                <button class="sermon-btn outline">Notes ↓</button>
+              </div>
+            </div>
+          </div>
+          <div style="text-align: center; margin-top: 36px">
+            <button class="btn-outline">Load More Sermons</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================
+     RESOURCES PAGE
+============================ -->
+    <div class="page" id="page-resources">
+      <div class="page-hero">
+        <h1>Resources & Downloads</h1>
+        <p>Bulletins, devotionals, forms, and more — all available for free.</p>
+      </div>
+      <section>
+        <div class="container">
+          <div class="filter-bar">
+            <input type="text" placeholder="🔍 Search resources..." />
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Bulletins</button>
+            <button class="filter-btn">Devotionals</button>
+            <button class="filter-btn">Programmes</button>
+            <button class="filter-btn">Forms</button>
+            <button class="filter-btn">Announcements</button>
+          </div>
+          <div class="resource-grid">
+            <div class="resource-card">
+              <div class="resource-icon">📄</div>
+              <div class="resource-cat">Bulletin</div>
+              <div class="resource-title">Sunday Bulletin — Feb 22, 2026</div>
+              <div class="resource-desc">
+                This week's order of service, announcements, tithing update, and
+                weekly Bible reading plan.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">PDF · 450 KB · Feb 21</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon">📖</div>
+              <div class="resource-cat">Devotional</div>
+              <div class="resource-title">Daily Devotional — February 2026</div>
+              <div class="resource-desc">
+                31-day devotional guide for the month. Scripture, reflection,
+                and prayer points for each day.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">PDF · 1.2 MB · Jan 31</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon">📋</div>
+              <div class="resource-cat">Programme</div>
+              <div class="resource-title">Annual Convention Programme 2026</div>
+              <div class="resource-desc">
+                Full schedule, speaker profiles, accommodation info, and
+                registration details for the 39th Annual Convention.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">PDF · 2.1 MB · Feb 10</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon">📝</div>
+              <div class="resource-cat">Form</div>
+              <div class="resource-title">Youth Camp Application Form 2026</div>
+              <div class="resource-desc">
+                Download, complete, and return to church office by May 15.
+                Attach medical info if applicable.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">DOCX · 120 KB · Feb 10</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon">📢</div>
+              <div class="resource-cat">Announcement</div>
+              <div class="resource-title">40-Day Fasting Prayer Guide</div>
+              <div class="resource-desc">
+                Structured daily prayer and fasting guide for the church's
+                annual 40-Day Prayer & Fasting Revival starting March 1.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">PDF · 800 KB · Feb 20</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon">📄</div>
+              <div class="resource-cat">Bulletin</div>
+              <div class="resource-title">Sunday Bulletin — Feb 15, 2026</div>
+              <div class="resource-desc">
+                Order of service, sermon notes outline, tithing, and upcoming
+                events for the week of Feb 15.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">PDF · 430 KB · Feb 14</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon">🎵</div>
+              <div class="resource-cat">Media</div>
+              <div class="resource-title">
+                Worship Songs — Covenant Night Vigil Set
+              </div>
+              <div class="resource-desc">
+                Audio recordings of the worship session from the January
+                All-Night Vigil. Includes lyrics PDF.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">MP3 · 45 MB · Jan 28</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+            <div class="resource-card">
+              <div class="resource-icon">📝</div>
+              <div class="resource-cat">Form</div>
+              <div class="resource-title">New Member Registration Form</div>
+              <div class="resource-desc">
+                Welcome to the family! Complete this form and return it to the
+                membership desk on any Sunday.
+              </div>
+              <div class="resource-foot">
+                <div class="resource-meta">PDF · 95 KB · Jan 1</div>
+                <div class="download-btn">↓ Download</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================
+     CONTACT PAGE
+============================ -->
+    <div class="page" id="page-contact">
+      <div class="page-hero">
+        <h1>Get In Touch</h1>
+        <p>
+          We'd love to hear from you. Reach out and we'll respond within 24
+          hours.
+        </p>
+      </div>
+      <section>
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-form-wrap">
+              <h3>Send a Message</h3>
+              <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label>Phone Number (optional)</label>
+                <input type="tel" placeholder="+234 000 000 0000" />
+              </div>
+              <div class="form-group">
+                <label>Subject</label>
+                <select>
+                  <option>General Inquiry</option>
+                  <option>Prayer Request</option>
+                  <option>Event Information</option>
+                  <option>Membership</option>
+                  <option>Counselling</option>
+                  <option>Partnership / Giving</option>
+                  <option>Media Request</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Message *</label>
+                <textarea
+                  placeholder="Share your message, prayer request, or inquiry..."
+                  required
+                ></textarea>
+              </div>
+              <button
+                class="btn-primary"
+                style="width: 100%; justify-content: center"
+                onclick="submitContact()"
+              >
+                Send Message ✦
+              </button>
+              <div class="form-success" id="contact-success">
+                ✅ Thank you! Your message has been sent. We'll respond within
+                24 hours.
+              </div>
+            </div>
+            <div class="contact-info-wrap">
+              <div class="contact-info-card">
+                <h3>Find Us</h3>
+                <div class="info-row">
+                  <div class="info-icon">📍</div>
+                  <div>
+                    <div class="info-label">Address</div>
+                    <div class="info-val">
+                      15 Covenant Way, GRA Phase 2<br />Lagos State, Nigeria
+                    </div>
+                  </div>
+                </div>
+                <div class="info-row">
+                  <div class="info-icon">📞</div>
+                  <div>
+                    <div class="info-label">Phone</div>
+                    <div class="info-val">
+                      +234 801 234 5678<br />+234 802 345 6789
+                    </div>
+                  </div>
+                </div>
+                <div class="info-row">
+                  <div class="info-icon">✉️</div>
+                  <div>
+                    <div class="info-label">Email</div>
+                    <div class="info-val">
+                      hello@gracecovenantchurch.org<br />admin@gracecovenantchurch.org
+                    </div>
+                  </div>
+                </div>
+                <div class="info-row">
+                  <div class="info-icon">🕐</div>
+                  <div>
+                    <div class="info-label">Service Times</div>
+                    <div class="info-val">
+                      Sunday: 7:30 AM & 10:00 AM<br />Wednesday: 6:00 PM<br />Friday:
+                      7:00 PM
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="map-placeholder">📍 Google Map Embed Goes Here</div>
+              <div
+                style="
+                  display: flex;
+                  gap: 10px;
+                  margin-top: 16px;
+                  flex-wrap: wrap;
+                "
+              >
+                <button class="btn-outline" style="flex: 1">Facebook</button>
+                <button class="btn-outline" style="flex: 1">YouTube</button>
+                <button class="btn-outline" style="flex: 1">Instagram</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================
+     ADMIN PAGE
+============================ -->
+    <div class="page" id="page-admin">
+      <!-- Login Screen -->
+      <div class="admin-login" id="admin-login">
+        <div class="login-card">
+          <div class="login-logo">
+            <div class="login-logo-icon">🔒</div>
+            <h2>Admin Dashboard</h2>
+            <p>His Mercy and Glory Bible Church · Staff Portal</p>
+          </div>
+          <div class="login-error" id="login-error">
+            Incorrect email or password. Please try again.
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input
+              type="email"
+              id="admin-email"
+              placeholder="admin@gracecovenantchurch.org"
+            />
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input
+              type="password"
+              id="admin-pass"
+              placeholder="••••••••"
+              onkeypress="if (event.key === 'Enter') doLogin();"
+            />
+          </div>
+          <button
+            class="btn-primary"
+            style="width: 100%; justify-content: center; margin-top: 4px"
+            onclick="doLogin()"
+          >
+            Sign In →
+          </button>
+          <p
+            style="
+              text-align: center;
+              font-size: 0.8rem;
+              color: var(--text-muted);
+              margin-top: 16px;
+            "
+          >
+            Demo: admin@church.org / admin123
+          </p>
+        </div>
+      </div>
+
+      <!-- Dashboard (shown after login) -->
+      <div id="admin-dashboard" style="display: none">
+        <div class="admin-layout">
+          <div class="admin-sidebar">
+            <div class="admin-sidebar-title">
+              His Mercy and Glory
+              <span>Admin Portal</span>
+            </div>
+            <div
+              class="admin-nav-item active"
+              onclick="showAdminPanel('overview', this)"
+            >
+              📊 Overview
+            </div>
+            <div
+              class="admin-nav-item"
+              onclick="showAdminPanel('announcements', this)"
+            >
+              📢 Announcements
+            </div>
+            <div
+              class="admin-nav-item"
+              onclick="showAdminPanel('events-admin', this)"
+            >
+              📅 Events
+            </div>
+            <div
+              class="admin-nav-item"
+              onclick="showAdminPanel('sermons-admin', this)"
+            >
+              🎙 Sermons
+            </div>
+            <div
+              class="admin-nav-item"
+              onclick="showAdminPanel('resources-admin', this)"
+            >
+              📁 Resources
+            </div>
+            <div
+              class="admin-nav-item"
+              onclick="showAdminPanel('upload', this)"
+            >
+              ⬆ Upload Files
+            </div>
+            <div
+              class="admin-nav-item"
+              style="
+                margin-top: auto;
+                border-top: 1px solid rgba(255, 255, 255, 0.1);
+                padding-top: 16px;
+              "
+              onclick="doLogout()"
+            >
+              🚪 Sign Out
+            </div>
+          </div>
+          <div class="admin-content">
+            <!-- Overview Panel -->
+            <div class="admin-panel active" id="panel-overview">
+              <div class="admin-header">
+                <h2>Dashboard Overview</h2>
+                <span style="font-size: 0.85rem; color: var(--text-muted)"
+                  >Welcome back, Admin · Sun, Feb 22, 2026</span
+                >
+              </div>
+              <div class="admin-stat-grid">
+                <div class="admin-stat">
+                  <div class="admin-stat-num">4</div>
+                  <div class="admin-stat-label">Active Announcements</div>
+                </div>
+                <div class="admin-stat red">
+                  <div class="admin-stat-num">8</div>
+                  <div class="admin-stat-label">Upcoming Events</div>
+                </div>
+                <div class="admin-stat yellow">
+                  <div class="admin-stat-num">24</div>
+                  <div class="admin-stat-label">Sermons Published</div>
+                </div>
+                <div class="admin-stat">
+                  <div class="admin-stat-num">16</div>
+                  <div class="admin-stat-label">Resources Available</div>
+                </div>
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: var(--radius);
+                  padding: 24px;
+                  box-shadow: var(--shadow-sm);
+                "
+              >
+                <h3
+                  style="
+                    font-family: var(--font-head);
+                    font-size: 1.3rem;
+                    margin-bottom: 16px;
+                  "
+                >
+                  Quick Actions
+                </h3>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap">
+                  <button
+                    class="btn-primary"
+                    onclick="
+                      showAdminPanel(
+                        'announcements',
+                        document.querySelector('.admin-nav-item:nth-child(2)'),
+                      )
+                    "
+                  >
+                    + New Announcement
+                  </button>
+                  <button
+                    class="btn-red"
+                    onclick="
+                      showAdminPanel(
+                        'events-admin',
+                        document.querySelector('.admin-nav-item:nth-child(3)'),
+                      )
+                    "
+                  >
+                    + New Event
+                  </button>
+                  <button
+                    class="btn-outline"
+                    onclick="
+                      showAdminPanel(
+                        'upload',
+                        document.querySelector('.admin-nav-item:nth-child(7)'),
+                      )
+                    "
+                  >
+                    ⬆ Upload File
+                  </button>
+                  <button
+                    class="btn-outline"
+                    onclick="
+                      showAdminPanel(
+                        'sermons-admin',
+                        document.querySelector('.admin-nav-item:nth-child(4)'),
+                      )
+                    "
+                  >
+                    + Add Sermon
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Announcements Panel -->
+            <div class="admin-panel" id="panel-announcements">
+              <div class="admin-header">
+                <h2>Announcements</h2>
+                <button class="btn-primary">+ New Announcement</button>
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: var(--radius);
+                  padding: 24px;
+                  box-shadow: var(--shadow-sm);
+                  margin-bottom: 24px;
+                "
+              >
+                <h4 style="margin-bottom: 16px; color: var(--text)">
+                  Create / Edit Announcement
+                </h4>
+                <div class="form-group">
+                  <label>Title</label
+                  ><input type="text" placeholder="Announcement title..." />
+                </div>
+                <div class="form-group">
+                  <label>Body</label
+                  ><textarea
+                    placeholder="Full announcement text..."
+                    style="min-height: 100px"
+                  ></textarea>
+                </div>
+                <button class="btn-primary">Save Announcement</button>
+              </div>
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Title</th>
+                    <th>Date Posted</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Annual Convention Registration Open</td>
+                    <td>Feb 12, 2026</td>
+                    <td><span class="tag-green card-tag">Active</span></td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Communion Sunday – February 23</td>
+                    <td>Feb 18, 2026</td>
+                    <td><span class="tag-green card-tag">Active</span></td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Youth Camp 2026 – Applications Open</td>
+                    <td>Feb 10, 2026</td>
+                    <td><span class="tag-green card-tag">Active</span></td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Sunday Bulletins Now Available Online</td>
+                    <td>Feb 5, 2026</td>
+                    <td><span class="tag-silver card-tag">Published</span></td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Events Panel -->
+            <div class="admin-panel" id="panel-events-admin">
+              <div class="admin-header">
+                <h2>Events</h2>
+                <button class="btn-primary">+ New Event</button>
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: var(--radius);
+                  padding: 24px;
+                  box-shadow: var(--shadow-sm);
+                  margin-bottom: 24px;
+                "
+              >
+                <h4 style="margin-bottom: 16px">Create / Edit Event</h4>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 16px;
+                  "
+                >
+                  <div class="form-group">
+                    <label>Event Title</label
+                    ><input type="text" placeholder="Event name..." />
+                  </div>
+                  <div class="form-group">
+                    <label>Category</label
+                    ><select>
+                      <option>Special</option>
+                      <option>Quarterly</option>
+                      <option>Monthly</option>
+                      <option>Mid-Week</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label>Date</label><input type="date" />
+                  </div>
+                  <div class="form-group">
+                    <label>Venue</label
+                    ><input type="text" placeholder="Location..." />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>Description</label
+                  ><textarea
+                    placeholder="Full event description..."
+                    style="min-height: 100px"
+                  ></textarea>
+                </div>
+                <div class="form-group">
+                  <label>Poster Image</label
+                  ><input type="file" accept="image/*" />
+                </div>
+                <button class="btn-primary">Save Event</button>
+              </div>
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>40-Day Prayer & Fasting Revival</td>
+                    <td><span class="tag-red card-tag">Special</span></td>
+                    <td>Mar 1 – Apr 9</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>39th Annual Convention</td>
+                    <td><span class="tag-yellow card-tag">Quarterly</span></td>
+                    <td>Mar 15–17</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Youth Breakfast & Mentoring</td>
+                    <td><span class="tag-green card-tag">Monthly</span></td>
+                    <td>Mar 8</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Virtuous Women Fellowship</td>
+                    <td><span class="tag-green card-tag">Monthly</span></td>
+                    <td>Mar 1</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Sermons Panel -->
+            <div class="admin-panel" id="panel-sermons-admin">
+              <div class="admin-header">
+                <h2>Sermons</h2>
+                <button class="btn-primary">+ Add Sermon</button>
+              </div>
+              <div
+                style="
+                  background: white;
+                  border-radius: var(--radius);
+                  padding: 24px;
+                  box-shadow: var(--shadow-sm);
+                  margin-bottom: 24px;
+                "
+              >
+                <h4 style="margin-bottom: 16px">Add / Edit Sermon</h4>
+                <div
+                  style="
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 16px;
+                  "
+                >
+                  <div class="form-group">
+                    <label>Sermon Title</label
+                    ><input type="text" placeholder="Title..." />
+                  </div>
+                  <div class="form-group">
+                    <label>Preacher</label
+                    ><input type="text" placeholder="Speaker name..." />
+                  </div>
+                  <div class="form-group">
+                    <label>Date</label><input type="date" />
+                  </div>
+                  <div class="form-group">
+                    <label>Category</label
+                    ><select>
+                      <option>Faith</option>
+                      <option>Prayer</option>
+                      <option>Growth</option>
+                      <option>Family</option>
+                      <option>Prophecy</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>YouTube / Media URL</label
+                  ><input
+                    type="url"
+                    placeholder="https://youtube.com/watch?v=..."
+                  />
+                </div>
+                <div class="form-group">
+                  <label>Sermon Notes (PDF)</label
+                  ><input type="file" accept=".pdf" />
+                </div>
+                <button class="btn-primary">Save Sermon</button>
+              </div>
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Title</th>
+                    <th>Preacher</th>
+                    <th>Date</th>
+                    <th>Category</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>The Anatomy of a Breakthrough</td>
+                    <td>Pst. David Adeyemi</td>
+                    <td>Feb 16</td>
+                    <td><span class="tag-green card-tag">Faith</span></td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>When Prayer Changes Nothing</td>
+                    <td>Pst. David Adeyemi</td>
+                    <td>Feb 9</td>
+                    <td><span class="tag-red card-tag">Prayer</span></td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Marriage: Building on the Right Foundation</td>
+                    <td>Pst. Grace Adeyemi</td>
+                    <td>Feb 2</td>
+                    <td><span class="tag-yellow card-tag">Family</span></td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Resources Panel -->
+            <div class="admin-panel" id="panel-resources-admin">
+              <div class="admin-header">
+                <h2>Resources</h2>
+                <button class="btn-primary">+ Add Resource</button>
+              </div>
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Size</th>
+                    <th>Uploaded</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Sunday Bulletin — Feb 22, 2026</td>
+                    <td><span class="tag-green card-tag">Bulletin</span></td>
+                    <td>450 KB</td>
+                    <td>Feb 21</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Daily Devotional — February 2026</td>
+                    <td><span class="tag-red card-tag">Devotional</span></td>
+                    <td>1.2 MB</td>
+                    <td>Jan 31</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Annual Convention Programme 2026</td>
+                    <td><span class="tag-yellow card-tag">Programme</span></td>
+                    <td>2.1 MB</td>
+                    <td>Feb 10</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Youth Camp Application Form 2026</td>
+                    <td><span class="tag-silver card-tag">Form</span></td>
+                    <td>120 KB</td>
+                    <td>Feb 10</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>40-Day Fasting Prayer Guide</td>
+                    <td>
+                      <span class="tag-green card-tag">Announcement</span>
+                    </td>
+                    <td>800 KB</td>
+                    <td>Feb 20</td>
+                    <td class="admin-actions">
+                      <button class="admin-btn edit">Edit</button
+                      ><button class="admin-btn delete">Delete</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Upload Panel -->
+            <div class="admin-panel" id="panel-upload">
+              <div class="admin-header">
+                <h2>Upload Files</h2>
+              </div>
+              <div style="max-width: 640px">
+                <div
+                  class="upload-zone"
+                  onclick="this.querySelector('input').click()"
+                >
+                  <input
+                    type="file"
+                    style="display: none"
+                    multiple
+                    accept=".pdf,.docx,.jpg,.png,.mp3,.mp4"
+                  />
+                  <div class="upload-zone-icon">☁️</div>
+                  <p><strong>Click to upload</strong> or drag and drop here</p>
+                  <p style="font-size: 0.8rem; margin-top: 6px">
+                    Allowed: PDF, DOCX, JPG, PNG, MP3, MP4 · Max 50 MB per file
+                  </p>
+                </div>
+                <div
+                  style="
+                    background: white;
+                    border-radius: var(--radius);
+                    padding: 24px;
+                    box-shadow: var(--shadow-sm);
+                  "
+                >
+                  <h4 style="margin-bottom: 16px">File Details</h4>
+                  <div class="form-group">
+                    <label>File Title</label
+                    ><input type="text" placeholder="Human-readable title..." />
+                  </div>
+                  <div class="form-group">
+                    <label>Category</label>
+                    <select>
+                      <option>Bulletin</option>
+                      <option>Devotional</option>
+                      <option>Programme</option>
+                      <option>Form</option>
+                      <option>Announcement</option>
+                      <option>Media</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label>Description</label
+                    ><textarea
+                      placeholder="Brief description for visitors..."
+                      style="min-height: 80px"
+                    ></textarea>
+                  </div>
+                  <button class="btn-primary">Upload & Publish</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================
+     FOOTER
+============================ -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand-name">
+              His Mercy and Glory Bible Church
+            </div>
+            <div class="footer-brand-desc">
+              Rooted in the Word. Growing in grace. Reaching out in love. A
+              community of faith serving God and people since 1985.
+            </div>
+            <div class="social-links">
+              <div class="social-link">f</div>
+              <div class="social-link">▶</div>
+              <div class="social-link">ig</div>
+              <div class="social-link">✉</div>
+            </div>
+          </div>
+          <div>
+            <div class="footer-heading">Quick Links</div>
+            <div class="footer-link" onclick="showPage('about')">About Us</div>
+            <div class="footer-link" onclick="showPage('services')">
+              Services
+            </div>
+            <div class="footer-link" onclick="showPage('events')">Events</div>
+            <div class="footer-link" onclick="showPage('sermons')">Sermons</div>
+            <div class="footer-link" onclick="showPage('resources')">
+              Resources
+            </div>
+            <div class="footer-link" onclick="showPage('contact')">Contact</div>
+          </div>
+          <div>
+            <div class="footer-heading">Programmes</div>
+            <div class="footer-link">Sunday Service</div>
+            <div class="footer-link">Prayer Meeting</div>
+            <div class="footer-link">Bible Study</div>
+            <div class="footer-link">All-Night Vigil</div>
+            <div class="footer-link">Youth Breakfast</div>
+            <div class="footer-link">Annual Convention</div>
+          </div>
+          <div>
+            <div class="footer-heading">Service Times</div>
+            <div class="footer-service-row">
+              <strong>Sunday</strong>7:30 AM & 10:00 AM
+            </div>
+            <div class="footer-service-row">
+              <strong>Wednesday</strong>6:00 PM – 7:30 PM
+            </div>
+            <div class="footer-service-row">
+              <strong>Friday</strong>7:00 PM – 9:00 PM
+            </div>
+            <div class="footer-service-row" style="margin-top: 12px">
+              <strong>Address</strong>15 Covenant Way, GRA Phase 2, Lagos
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-copy">
+            © 2026 His Mercy and Glory Bible Church. All rights reserved.
+          </div>
+          <div class="footer-cross">✦</div>
+          <div class="footer-copy">Built with Faith & Excellence</div>
+        </div>
+      </div>
+    </footer>
+    <script src="church.js" defer></script>
+  </body>
+</html>
