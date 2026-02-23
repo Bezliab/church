@@ -310,7 +310,7 @@ select {
 }
 .hero-inner {
   max-width: 1200px;
-  margin: 0 auto;
+  margin: 0 6.4rem;
   padding: 80px 24px;
   position: relative;
   z-index: 1;
